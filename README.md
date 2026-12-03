@@ -6,9 +6,11 @@
 
 Entry for the make.fun bounty [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203).
 
-`main.py` draws the image with Pillow (no network, deterministic — the same
-bytes on every run) and writes it to `/output/entry.png`: a newspaper front
-grid with a big date banner and six story cards for Thursday 3 December 2026:
+`render.py` draws the image once, offline, with Pillow and writes it to
+`entry.png`; `main.py` (stdlib only) copies that file to
+`/output/entry.png`, so the graded runs are byte-identical and need no
+third-party package. The image: a newspaper front grid with a big date
+banner and six story cards for Thursday 3 December 2026:
 
 - **Asia** — Kim in Beijing: first state visit to China
 - **Middle East** — Iran used Starlink: in attack on US forces
